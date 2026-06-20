@@ -1,0 +1,15 @@
+{
+  "name": "activity-11-debugging-challenge-a",
+  "version": "1.0.0",
+  "description": "W2 Activity 11: Debugging Challenge A - Practice fundamental JavaScript concepts through 6 debugging exercises",
+  "main": "index.html",
+  "scripts": {
+    "start": "servor --reload"
+  },
+  "keywords": ["javascript", "debugging", "console", "alerts", "variables", "operators", "control-flow", "loops", "functions"],
+  "author": "Telebort Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}
